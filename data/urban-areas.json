@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-05-10T00:00:00.000Z",
+  "source": {
+    "note": "Minimal release metadata for the political-only map build."
+  },
+  "release": {
+    "id": "acs2024_5yr",
+    "name": "ACS 2024 5-year",
+    "years": "2020-2024"
+  },
+  "count": 0,
+  "areas": []
+}

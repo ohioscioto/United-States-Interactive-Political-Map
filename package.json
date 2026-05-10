@@ -1,0 +1,9 @@
+{
+  "name": "united-states-interactive-political-map",
+  "version": "1.0.0",
+  "description": "Interactive political district map for the United States.",
+  "private": true,
+  "scripts": {
+    "check": "node --check assets/app.js"
+  }
+}
